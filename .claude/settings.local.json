@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(cd D:/mcp && deno check main.ts 2>&1)",
+      "Bash(cd D:/mcp && deno --version 2>&1 | head -1)"
+    ]
+  }
+}

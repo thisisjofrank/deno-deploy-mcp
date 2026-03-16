@@ -1,0 +1,13 @@
+{
+  "version": "1.0.0",
+  "imports": {
+    "@modelcontextprotocol/sdk": "npm:@modelcontextprotocol/sdk@^1",
+    "@std/path": "jsr:@std/path@^1",
+    "@std/fs": "jsr:@std/fs@^1",
+    "zod": "npm:zod@^3"
+  },
+  "tasks": {
+    "start": "deno run --allow-net --allow-read --allow-write --allow-run --allow-env main.ts",
+    "dev": "deno run --watch --allow-net --allow-read --allow-write --allow-run --allow-env main.ts"
+  }
+}
